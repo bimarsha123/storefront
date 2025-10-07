@@ -14,7 +14,7 @@ export const CloseButton = (props: Props) => {
 			)}
 			aria-controls={props["aria-controls"]}
 			aria-expanded={true}
-			aria-label="Close menu"
+			aria-label="Close Menu"
 			onClick={props.onClick}
 		>
 			{/* Abstract background elements */}
