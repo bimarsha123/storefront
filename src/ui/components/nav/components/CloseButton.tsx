@@ -10,11 +10,11 @@ export const CloseButton = (props: Props) => {
 	return (
 		<button
 			className={clsx(
-				"relative flex h-6 w-6 flex-col items-center justify-center gap-1.5 self-end overflow-hidden rounded-full md:hidden",
+				"relative flex h-8 w-8 flex-col items-center justify-center gap-1.5 self-end overflow-hidden rounded-full md:hidden",
 			)}
 			aria-controls={props["aria-controls"]}
 			aria-expanded={true}
-			aria-label="Close Menu"
+			aria-label="Close menu"
 			onClick={props.onClick}
 		>
 			{/* Abstract background elements */}
